@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AdicionarCurso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdicionarNota.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdicionarSala.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AtualizarCursos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AtualizarNota.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AtualizarSala.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Cursos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ExcluirCursos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ExcluirNota.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ExcluirSala.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Notas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Salas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

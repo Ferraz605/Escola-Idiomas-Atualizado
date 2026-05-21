@@ -1,0 +1,456 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\atuescolaidiomas\\cursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\cursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\cursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\cursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\atuescolaidiomas\\excluirnota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\excluirnota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\notas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\notas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\excluirnota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\excluirnota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\adicionarcurso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\adicionarcurso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\atuescolaidiomas\\adicionarcurso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\adicionarcurso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\adicionarnota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\adicionarnota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\salas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\salas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\excluirsala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\excluirsala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\excluircursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\excluircursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\atualizarsala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\atualizarsala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\atualizarnota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\atualizarnota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\atuescolaidiomas\\atualizarcursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\atualizarcursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\adicionarsala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\adicionarsala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\adicionarsala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\adicionarsala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\atualizarsala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\atualizarsala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\salas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\salas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\daosalas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\daosalas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\excluirsala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\excluirsala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\excluircursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\excluircursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\atualizarcursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\atualizarcursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\daocursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\daocursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|c:\\users\\jo\u00E3o\\source\\repos\\atuescolaidiomas\\atuescolaidiomas\\daoidiomas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E21385-2A6C-60E5-4752-A8798F640BAC}|AtuEscolaIdiomas\\AtuEscolaIdiomas.csproj|solutionrelative:atuescolaidiomas\\daoidiomas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 23,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DAOCursos.cs",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\DAOCursos.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\DAOCursos.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\DAOCursos.cs",
+              "RelativeToolTip": "AtuEscolaIdiomas\\DAOCursos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:29:38.484Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ExcluirCursos.cs",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\ExcluirCursos.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\ExcluirCursos.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\ExcluirCursos.cs",
+              "RelativeToolTip": "AtuEscolaIdiomas\\ExcluirCursos.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAnwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T22:18:09.438Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExcluirNota.cs",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\ExcluirNota.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\ExcluirNota.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\ExcluirNota.cs",
+              "RelativeToolTip": "AtuEscolaIdiomas\\ExcluirNota.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAnwDEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T01:37:09.598Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Notas.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\Notas.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\Notas.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\Notas.cs [Projeto]",
+              "RelativeToolTip": "AtuEscolaIdiomas\\Notas.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T23:33:54.788Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\Form1.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\Form1.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\Form1.cs [Projeto]",
+              "RelativeToolTip": "AtuEscolaIdiomas\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T23:33:52.507Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AtualizarNota.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AtualizarNota.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\AtualizarNota.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AtualizarNota.cs [Projeto]",
+              "RelativeToolTip": "AtuEscolaIdiomas\\AtualizarNota.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T23:31:16.897Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdicionarNota.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AdicionarNota.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\AdicionarNota.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AdicionarNota.cs [Projeto]",
+              "RelativeToolTip": "AtuEscolaIdiomas\\AdicionarNota.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T23:27:43.663Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ExcluirSala.cs",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\ExcluirSala.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\ExcluirSala.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\ExcluirSala.cs",
+              "RelativeToolTip": "AtuEscolaIdiomas\\ExcluirSala.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T23:14:38.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ExcluirSala.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\ExcluirSala.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\ExcluirSala.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\ExcluirSala.cs [Projeto]",
+              "RelativeToolTip": "AtuEscolaIdiomas\\ExcluirSala.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T23:13:50.864Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AtualizarSala.cs",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AtualizarSala.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\AtualizarSala.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AtualizarSala.cs",
+              "RelativeToolTip": "AtuEscolaIdiomas\\AtualizarSala.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAmwEwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T23:09:09.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AtualizarSala.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AtualizarSala.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\AtualizarSala.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AtualizarSala.cs [Projeto]",
+              "RelativeToolTip": "AtuEscolaIdiomas\\AtualizarSala.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T23:06:50.04Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdicionarSala.cs",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AdicionarSala.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\AdicionarSala.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AdicionarSala.cs",
+              "RelativeToolTip": "AtuEscolaIdiomas\\AdicionarSala.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwEEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T23:02:18.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdicionarSala.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AdicionarSala.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\AdicionarSala.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AdicionarSala.cs [Projeto]",
+              "RelativeToolTip": "AtuEscolaIdiomas\\AdicionarSala.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T22:59:31.006Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DAOSalas.cs",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\DAOSalas.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\DAOSalas.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\DAOSalas.cs",
+              "RelativeToolTip": "AtuEscolaIdiomas\\DAOSalas.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAcwH4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T22:54:13.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Salas.cs",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\Salas.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\Salas.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\Salas.cs",
+              "RelativeToolTip": "AtuEscolaIdiomas\\Salas.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAewA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T22:51:32.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Salas.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\Salas.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\Salas.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\Salas.cs [Projeto]",
+              "RelativeToolTip": "AtuEscolaIdiomas\\Salas.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T22:47:51.279Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExcluirNota.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\ExcluirNota.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\ExcluirNota.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\ExcluirNota.cs [Projeto]",
+              "RelativeToolTip": "AtuEscolaIdiomas\\ExcluirNota.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T01:35:26.742Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ExcluirCursos.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\ExcluirCursos.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\ExcluirCursos.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\ExcluirCursos.cs [Projeto]",
+              "RelativeToolTip": "AtuEscolaIdiomas\\ExcluirCursos.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T22:16:37.219Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AtualizarCursos.cs",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AtualizarCursos.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\AtualizarCursos.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AtualizarCursos.cs",
+              "RelativeToolTip": "AtuEscolaIdiomas\\AtualizarCursos.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAIA5wBoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:02:59.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AtualizarCursos.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AtualizarCursos.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\AtualizarCursos.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AtualizarCursos.cs [Projeto]",
+              "RelativeToolTip": "AtuEscolaIdiomas\\AtualizarCursos.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:00:56.633Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdicionarCurso.cs",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AdicionarCurso.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\AdicionarCurso.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AdicionarCurso.cs",
+              "RelativeToolTip": "AtuEscolaIdiomas\\AdicionarCurso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:47:34.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdicionarCurso.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AdicionarCurso.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\AdicionarCurso.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\AdicionarCurso.cs [Projeto]",
+              "RelativeToolTip": "AtuEscolaIdiomas\\AdicionarCurso.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:45:34.834Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\Program.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\Program.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\Program.cs",
+              "RelativeToolTip": "AtuEscolaIdiomas\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:41:11.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DAOIdiomas.cs",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\DAOIdiomas.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\DAOIdiomas.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\DAOIdiomas.cs",
+              "RelativeToolTip": "AtuEscolaIdiomas\\DAOIdiomas.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAnwCwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:35:41.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cursos.cs",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\Cursos.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\Cursos.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\Cursos.cs",
+              "RelativeToolTip": "AtuEscolaIdiomas\\Cursos.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAwFYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:12:29.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cursos.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\Cursos.cs",
+              "RelativeDocumentMoniker": "AtuEscolaIdiomas\\Cursos.cs",
+              "ToolTip": "C:\\Users\\Jo\u00E3o\\source\\repos\\AtuEscolaIdiomas\\AtuEscolaIdiomas\\Cursos.cs [Projeto]",
+              "RelativeToolTip": "AtuEscolaIdiomas\\Cursos.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:09:28.14Z",
+              "EditorCaption": " [Projeto]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
